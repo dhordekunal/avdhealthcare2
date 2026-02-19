@@ -9,7 +9,7 @@ from airflow.providers.google.cloud.operators.dataproc import (
 )
 
 PROJECT_ID = "projectkunal123"
-REGION = "us-east1"
+REGION = "us-west1"
 CLUSTER_NAME = "cluster-1"
 COMPOSER_BUCKET = "us-central1-avd-healthcare--4e121fd0-bucket"
 
